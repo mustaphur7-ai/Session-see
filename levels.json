@@ -1,157 +1,842 @@
 {
   "sample": false,
-  "session": "london",
-  "session_label": "London session",
-  "analyzed_at": "2026-12-03T13:58:07+03:00",
-  "analyzed_at_utc": "2026-12-03T10:58:07+00:00",
+  "session": "newyork",
+  "session_label": "New York session",
+  "analyzed_at": "2026-12-03T19:48:46+03:00",
+  "analyzed_at_utc": "2026-12-03T16:48:46+00:00",
   "spot_source": "PAXGUSDT",
   "ratio_basis": "gold at GLD close",
-  "gld_ratio": 10.8969,
-  "gld_spot": 335.41,
-  "xauusd_spot_at_analysis": 3727.63,
-  "atm_iv": 3.1874,
-  "expected_move_1sd": 748.46,
+  "gld_ratio": 10.8832,
+  "gld_spot": 342.87,
+  "xauusd_spot_at_analysis": 3731.51,
+  "atm_iv": 0.1428,
+  "expected_move_1sd": 33.57,
   "call_wall": {
-    "price": 7137.49,
-    "open_interest": 906,
-    "gex": 8875
+    "price": 3809.11,
+    "open_interest": 19358,
+    "gex": 49145342
   },
   "put_wall": {
-    "price": 2342.84,
-    "open_interest": 0,
-    "gex": 0
+    "price": 3700.28,
+    "open_interest": 13803,
+    "gex": -38173794
   },
-  "gamma_flip": 3472.19,
+  "gamma_flip": 3610.94,
   "resistances": [
     {
-      "price": 4476.09,
-      "score": 10.8,
-      "open_interest": 0,
-      "gex": 0
+      "price": 3754.69,
+      "score": 58.9,
+      "open_interest": 9324,
+      "gex": 39156980
     },
     {
-      "price": 5224.54,
-      "score": 7.5,
-      "open_interest": 0,
-      "gex": 0
+      "price": 3776.46,
+      "score": 55.9,
+      "open_interest": 7794,
+      "gex": 40772109
+    },
+    {
+      "price": 3809.11,
+      "score": 96.7,
+      "open_interest": 19358,
+      "gex": 49145342
     }
   ],
   "supports": [
     {
-      "price": 2979.17,
-      "score": 14.2,
-      "open_interest": 0,
-      "gex": 0
+      "price": 3700.28,
+      "score": 96.7,
+      "open_interest": 13803,
+      "gex": 38173794
     },
     {
-      "price": 2230.72,
-      "score": 16.8,
-      "open_interest": 0,
-      "gex": 0
+      "price": 3645.86,
+      "score": 53.1,
+      "open_interest": 8205,
+      "gex": 17492325
+    },
+    {
+      "price": 3591.44,
+      "score": 55.4,
+      "open_interest": 9586,
+      "gex": 16429752
     }
   ],
   "top_gex_strikes": [
     {
-      "price": 7137.49,
-      "net_gex": 8875,
-      "call_oi": 906,
-      "put_oi": 0
+      "price": 3732.92,
+      "net_gex": 47049359,
+      "call_oi": 4293,
+      "put_oi": 300
     },
     {
-      "price": 8227.18,
-      "net_gex": 1933,
-      "call_oi": 286,
-      "put_oi": 0
+      "price": 3776.46,
+      "net_gex": 40286309,
+      "call_oi": 7794,
+      "put_oi": 75
     },
     {
-      "price": 2669.75,
-      "net_gex": 1192,
-      "call_oi": 8,
-      "put_oi": 0
+      "price": 3700.28,
+      "net_gex": 35955812,
+      "call_oi": 17210,
+      "put_oi": 13803
     },
     {
-      "price": 2342.84,
-      "net_gex": 825,
-      "call_oi": 15,
-      "put_oi": 0
+      "price": 3711.16,
+      "net_gex": 33365739,
+      "call_oi": 4089,
+      "put_oi": 615
+    },
+    {
+      "price": 4026.77,
+      "net_gex": 27491661,
+      "call_oi": 33439,
+      "put_oi": 9485
+    },
+    {
+      "price": 3754.69,
+      "net_gex": 20322993,
+      "call_oi": 9324,
+      "put_oi": 6615
+    },
+    {
+      "price": 3830.87,
+      "net_gex": 19340201,
+      "call_oi": 8380,
+      "put_oi": 510
+    },
+    {
+      "price": 3678.51,
+      "net_gex": 17046681,
+      "call_oi": 3920,
+      "put_oi": 214
+    },
+    {
+      "price": 3722.04,
+      "net_gex": 15416424,
+      "call_oi": 2422,
+      "put_oi": 365
+    },
+    {
+      "price": 3809.11,
+      "net_gex": 14565970,
+      "call_oi": 19358,
+      "put_oi": 14095
     }
   ],
-  "front_expiry": "2026-12-18",
-  "next_expiry": null,
-  "gex_strikes": [],
+  "front_expiry": "2026-12-03",
+  "next_expiry": "2026-12-04",
+  "gex_strikes": [
+    {
+      "strike": 3439.08,
+      "net_gex": -198574,
+      "front_gex": 0,
+      "next_gex": 17838,
+      "call_oi": 82,
+      "put_oi": 452,
+      "vega_exposure": 3390,
+      "change_1d": null
+    },
+    {
+      "strike": 3449.96,
+      "net_gex": -106988,
+      "front_gex": 0,
+      "next_gex": 4445,
+      "call_oi": 136,
+      "put_oi": 381,
+      "vega_exposure": 4263,
+      "change_1d": null
+    },
+    {
+      "strike": 3460.85,
+      "net_gex": -77025,
+      "front_gex": 0,
+      "next_gex": 23769,
+      "call_oi": 315,
+      "put_oi": 829,
+      "vega_exposure": 7447,
+      "change_1d": null
+    },
+    {
+      "strike": 3471.73,
+      "net_gex": -249560,
+      "front_gex": 0,
+      "next_gex": 118470,
+      "call_oi": 234,
+      "put_oi": 754,
+      "vega_exposure": 4970,
+      "change_1d": null
+    },
+    {
+      "strike": 3482.61,
+      "net_gex": -11727185,
+      "front_gex": 252431,
+      "next_gex": -262944,
+      "call_oi": 2319,
+      "put_oi": 33308,
+      "vega_exposure": 263153,
+      "change_1d": null
+    },
+    {
+      "strike": 3493.5,
+      "net_gex": -217671,
+      "front_gex": 0,
+      "next_gex": 38778,
+      "call_oi": 226,
+      "put_oi": 790,
+      "vega_exposure": 5626,
+      "change_1d": null
+    },
+    {
+      "strike": 3504.38,
+      "net_gex": -620170,
+      "front_gex": 0,
+      "next_gex": -135307,
+      "call_oi": 220,
+      "put_oi": 4869,
+      "vega_exposure": 6894,
+      "change_1d": null
+    },
+    {
+      "strike": 3515.26,
+      "net_gex": 127222,
+      "front_gex": 0,
+      "next_gex": 77997,
+      "call_oi": 406,
+      "put_oi": 661,
+      "vega_exposure": 7566,
+      "change_1d": null
+    },
+    {
+      "strike": 3526.14,
+      "net_gex": -951583,
+      "front_gex": 0,
+      "next_gex": 121454,
+      "call_oi": 242,
+      "put_oi": 1320,
+      "vega_exposure": 9951,
+      "change_1d": null
+    },
+    {
+      "strike": 3537.03,
+      "net_gex": -6022314,
+      "front_gex": 128119,
+      "next_gex": 545859,
+      "call_oi": 5486,
+      "put_oi": 10713,
+      "vega_exposure": 245243,
+      "change_1d": null
+    },
+    {
+      "strike": 3547.91,
+      "net_gex": -827992,
+      "front_gex": 0,
+      "next_gex": 76112,
+      "call_oi": 325,
+      "put_oi": 1109,
+      "vega_exposure": 15465,
+      "change_1d": null
+    },
+    {
+      "strike": 3558.79,
+      "net_gex": 1048262,
+      "front_gex": 0,
+      "next_gex": 45087,
+      "call_oi": 1215,
+      "put_oi": 695,
+      "vega_exposure": 24450,
+      "change_1d": null
+    },
+    {
+      "strike": 3569.68,
+      "net_gex": -525262,
+      "front_gex": 0,
+      "next_gex": 131431,
+      "call_oi": 668,
+      "put_oi": 1378,
+      "vega_exposure": 15827,
+      "change_1d": null
+    },
+    {
+      "strike": 3580.56,
+      "net_gex": -492505,
+      "front_gex": 0,
+      "next_gex": 380122,
+      "call_oi": 470,
+      "put_oi": 1031,
+      "vega_exposure": 11281,
+      "change_1d": null
+    },
+    {
+      "strike": 3591.44,
+      "net_gex": -2055701,
+      "front_gex": 3297162,
+      "next_gex": 902447,
+      "call_oi": 8639,
+      "put_oi": 9586,
+      "vega_exposure": 306210,
+      "change_1d": null
+    },
+    {
+      "strike": 3602.33,
+      "net_gex": -1701195,
+      "front_gex": 450289,
+      "next_gex": 2877,
+      "call_oi": 719,
+      "put_oi": 1745,
+      "vega_exposure": 36992,
+      "change_1d": null
+    },
+    {
+      "strike": 3613.21,
+      "net_gex": 2005746,
+      "front_gex": 1425332,
+      "next_gex": 107969,
+      "call_oi": 1774,
+      "put_oi": 991,
+      "vega_exposure": 30235,
+      "change_1d": null
+    },
+    {
+      "strike": 3624.09,
+      "net_gex": 1157823,
+      "front_gex": 475800,
+      "next_gex": 343825,
+      "call_oi": 1388,
+      "put_oi": 988,
+      "vega_exposure": 38852,
+      "change_1d": null
+    },
+    {
+      "strike": 3634.98,
+      "net_gex": 889975,
+      "front_gex": 458061,
+      "next_gex": 1089778,
+      "call_oi": 1491,
+      "put_oi": 1283,
+      "vega_exposure": 42134,
+      "change_1d": null
+    },
+    {
+      "strike": 3645.86,
+      "net_gex": 6912027,
+      "front_gex": 725058,
+      "next_gex": 4685933,
+      "call_oi": 9136,
+      "put_oi": 8205,
+      "vega_exposure": 324818,
+      "change_1d": null
+    },
+    {
+      "strike": 3656.74,
+      "net_gex": 5440080,
+      "front_gex": 1173442,
+      "next_gex": 1537646,
+      "call_oi": 2364,
+      "put_oi": 715,
+      "vega_exposure": 39756,
+      "change_1d": null
+    },
+    {
+      "strike": 3667.63,
+      "net_gex": 8364451,
+      "front_gex": 1846505,
+      "next_gex": 5239148,
+      "call_oi": 2935,
+      "put_oi": 792,
+      "vega_exposure": 52744,
+      "change_1d": null
+    },
+    {
+      "strike": 3678.51,
+      "net_gex": 17046681,
+      "front_gex": 5222485,
+      "next_gex": 8659390,
+      "call_oi": 3920,
+      "put_oi": 214,
+      "vega_exposure": 42095,
+      "change_1d": null
+    },
+    {
+      "strike": 3689.39,
+      "net_gex": 8626242,
+      "front_gex": 4247153,
+      "next_gex": 2059592,
+      "call_oi": 2192,
+      "put_oi": 460,
+      "vega_exposure": 30398,
+      "change_1d": null
+    },
+    {
+      "strike": 3700.28,
+      "net_gex": 35955812,
+      "front_gex": 9093856,
+      "next_gex": 34109051,
+      "call_oi": 17210,
+      "put_oi": 13803,
+      "vega_exposure": 684601,
+      "change_1d": null
+    },
+    {
+      "strike": 3711.16,
+      "net_gex": 33365739,
+      "front_gex": 23162019,
+      "next_gex": 7826374,
+      "call_oi": 4089,
+      "put_oi": 615,
+      "vega_exposure": 54635,
+      "change_1d": null
+    },
+    {
+      "strike": 3722.04,
+      "net_gex": 15416424,
+      "front_gex": 2040441,
+      "next_gex": 11831899,
+      "call_oi": 2422,
+      "put_oi": 365,
+      "vega_exposure": 35043,
+      "change_1d": null
+    },
+    {
+      "strike": 3732.92,
+      "net_gex": 47049359,
+      "front_gex": 31450726,
+      "next_gex": 12737758,
+      "call_oi": 4293,
+      "put_oi": 300,
+      "vega_exposure": 54661,
+      "change_1d": null
+    },
+    {
+      "strike": 3743.81,
+      "net_gex": 12772243,
+      "front_gex": 7655277,
+      "next_gex": 2296284,
+      "call_oi": 1784,
+      "put_oi": 59,
+      "vega_exposure": 36393,
+      "change_1d": null
+    },
+    {
+      "strike": 3754.69,
+      "net_gex": 20322993,
+      "front_gex": 3315842,
+      "next_gex": 14840569,
+      "call_oi": 9324,
+      "put_oi": 6615,
+      "vega_exposure": 396111,
+      "change_1d": null
+    },
+    {
+      "strike": 3765.57,
+      "net_gex": 10655615,
+      "front_gex": 406967,
+      "next_gex": 7139664,
+      "call_oi": 2254,
+      "put_oi": 58,
+      "vega_exposure": 38451,
+      "change_1d": null
+    },
+    {
+      "strike": 3776.46,
+      "net_gex": 40286309,
+      "front_gex": 387515,
+      "next_gex": 29398570,
+      "call_oi": 7794,
+      "put_oi": 75,
+      "vega_exposure": 90090,
+      "change_1d": null
+    },
+    {
+      "strike": 3787.34,
+      "net_gex": 8401255,
+      "front_gex": 445729,
+      "next_gex": 953015,
+      "call_oi": 2254,
+      "put_oi": 47,
+      "vega_exposure": 31888,
+      "change_1d": null
+    },
+    {
+      "strike": 3798.22,
+      "net_gex": 4433820,
+      "front_gex": 16905,
+      "next_gex": 1176717,
+      "call_oi": 1435,
+      "put_oi": 62,
+      "vega_exposure": 23091,
+      "change_1d": null
+    },
+    {
+      "strike": 3809.11,
+      "net_gex": 14565970,
+      "front_gex": 63455,
+      "next_gex": 10964347,
+      "call_oi": 19358,
+      "put_oi": 14095,
+      "vega_exposure": 800187,
+      "change_1d": null
+    },
+    {
+      "strike": 3819.99,
+      "net_gex": 3154274,
+      "front_gex": 157813,
+      "next_gex": 2930988,
+      "call_oi": 2056,
+      "put_oi": 799,
+      "vega_exposure": 37709,
+      "change_1d": null
+    },
+    {
+      "strike": 3830.87,
+      "net_gex": 19340201,
+      "front_gex": 0,
+      "next_gex": 10590929,
+      "call_oi": 8380,
+      "put_oi": 510,
+      "vega_exposure": 96719,
+      "change_1d": null
+    },
+    {
+      "strike": 3841.76,
+      "net_gex": 10573929,
+      "front_gex": 0,
+      "next_gex": 2204454,
+      "call_oi": 5094,
+      "put_oi": 396,
+      "vega_exposure": 85150,
+      "change_1d": null
+    },
+    {
+      "strike": 3852.64,
+      "net_gex": 5083799,
+      "front_gex": 0,
+      "next_gex": 2927399,
+      "call_oi": 3901,
+      "put_oi": 531,
+      "vega_exposure": 64406,
+      "change_1d": null
+    },
+    {
+      "strike": 3863.52,
+      "net_gex": 3774974,
+      "front_gex": 0,
+      "next_gex": 1928134,
+      "call_oi": 7488,
+      "put_oi": 4438,
+      "vega_exposure": 220844,
+      "change_1d": null
+    },
+    {
+      "strike": 3874.41,
+      "net_gex": 2026160,
+      "front_gex": 0,
+      "next_gex": 1376470,
+      "call_oi": 3048,
+      "put_oi": 956,
+      "vega_exposure": 56493,
+      "change_1d": null
+    },
+    {
+      "strike": 3885.29,
+      "net_gex": 2040051,
+      "front_gex": 0,
+      "next_gex": 426959,
+      "call_oi": 2181,
+      "put_oi": 645,
+      "vega_exposure": 45243,
+      "change_1d": null
+    },
+    {
+      "strike": 3896.17,
+      "net_gex": -161412,
+      "front_gex": 0,
+      "next_gex": 71237,
+      "call_oi": 1267,
+      "put_oi": 1105,
+      "vega_exposure": 53744,
+      "change_1d": null
+    },
+    {
+      "strike": 3907.06,
+      "net_gex": 286410,
+      "front_gex": 0,
+      "next_gex": 261007,
+      "call_oi": 1024,
+      "put_oi": 459,
+      "vega_exposure": 20729,
+      "change_1d": null
+    },
+    {
+      "strike": 3917.94,
+      "net_gex": -2165323,
+      "front_gex": 0,
+      "next_gex": 404265,
+      "call_oi": 9307,
+      "put_oi": 8695,
+      "vega_exposure": 359557,
+      "change_1d": null
+    },
+    {
+      "strike": 3928.82,
+      "net_gex": 1658292,
+      "front_gex": 0,
+      "next_gex": 18698,
+      "call_oi": 1908,
+      "put_oi": 790,
+      "vega_exposure": 56959,
+      "change_1d": null
+    },
+    {
+      "strike": 3939.7,
+      "net_gex": -92521,
+      "front_gex": 0,
+      "next_gex": 28206,
+      "call_oi": 1007,
+      "put_oi": 970,
+      "vega_exposure": 42700,
+      "change_1d": null
+    },
+    {
+      "strike": 3950.59,
+      "net_gex": -79103,
+      "front_gex": 0,
+      "next_gex": 20756,
+      "call_oi": 1116,
+      "put_oi": 1053,
+      "vega_exposure": 41281,
+      "change_1d": null
+    },
+    {
+      "strike": 3961.47,
+      "net_gex": 217655,
+      "front_gex": 0,
+      "next_gex": 36588,
+      "call_oi": 904,
+      "put_oi": 602,
+      "vega_exposure": 24040,
+      "change_1d": null
+    },
+    {
+      "strike": 3972.35,
+      "net_gex": 5169056,
+      "front_gex": 0,
+      "next_gex": 30385,
+      "call_oi": 8588,
+      "put_oi": 4714,
+      "vega_exposure": 228254,
+      "change_1d": null
+    },
+    {
+      "strike": 3983.24,
+      "net_gex": 1029675,
+      "front_gex": 0,
+      "next_gex": 277772,
+      "call_oi": 3239,
+      "put_oi": 523,
+      "vega_exposure": 25123,
+      "change_1d": null
+    },
+    {
+      "strike": 3994.12,
+      "net_gex": 2646979,
+      "front_gex": 0,
+      "next_gex": 10019,
+      "call_oi": 2921,
+      "put_oi": 778,
+      "vega_exposure": 59926,
+      "change_1d": null
+    },
+    {
+      "strike": 4005.0,
+      "net_gex": 398675,
+      "front_gex": 0,
+      "next_gex": 5551,
+      "call_oi": 1348,
+      "put_oi": 920,
+      "vega_exposure": 34412,
+      "change_1d": null
+    },
+    {
+      "strike": 4015.89,
+      "net_gex": -3928567,
+      "front_gex": 0,
+      "next_gex": 201422,
+      "call_oi": 3812,
+      "put_oi": 5455,
+      "vega_exposure": 74339,
+      "change_1d": null
+    },
+    {
+      "strike": 4026.77,
+      "net_gex": 27491661,
+      "front_gex": 0,
+      "next_gex": 10331,
+      "call_oi": 33439,
+      "put_oi": 9485,
+      "vega_exposure": 750974,
+      "change_1d": null
+    }
+  ],
   "peak_gex": {
     "front": {
-      "price": 7137.49,
-      "value": 8875
+      "price": 3732.92,
+      "value": 31450726
     },
     "all": {
-      "price": 7137.49,
-      "value": 8875
+      "price": 3732.92,
+      "value": 47049359
     }
   },
   "iv_wall_above": {
     "front": {
-      "price": 7137.49,
-      "value": 403
+      "price": 3732.92,
+      "value": 7748
     },
     "all": {
-      "price": 7137.49,
-      "value": 403
+      "price": 3809.11,
+      "value": 800187
     }
   },
   "iv_wall_below": {
     "front": {
-      "price": 2342.84,
-      "value": 240
+      "price": 3711.16,
+      "value": 6933
     },
     "all": {
-      "price": 2342.84,
-      "value": 240
+      "price": 3700.28,
+      "value": 684601
     }
   },
   "top_front": [
     {
       "rank": 1,
-      "price": 7137.49,
-      "net_gex": 8875
+      "price": 3732.92,
+      "net_gex": 31450726
     },
     {
       "rank": 2,
-      "price": 8227.18,
-      "net_gex": 1933
+      "price": 3711.16,
+      "net_gex": 23162019
     },
     {
       "rank": 3,
-      "price": 2669.75,
-      "net_gex": 1192
+      "price": 3700.28,
+      "net_gex": 9093856
     },
     {
       "rank": 4,
-      "price": 2342.84,
-      "net_gex": 825
+      "price": 3743.81,
+      "net_gex": 7655277
+    },
+    {
+      "rank": 5,
+      "price": 3678.51,
+      "net_gex": 5222485
+    },
+    {
+      "rank": 6,
+      "price": 3689.39,
+      "net_gex": 4247153
+    },
+    {
+      "rank": 7,
+      "price": 3754.69,
+      "net_gex": 3315842
+    },
+    {
+      "rank": 8,
+      "price": 3591.44,
+      "net_gex": 3297162
+    },
+    {
+      "rank": 9,
+      "price": 3722.04,
+      "net_gex": 2040441
+    },
+    {
+      "rank": 10,
+      "price": 3667.63,
+      "net_gex": 1846505
     }
   ],
-  "top_next": [],
+  "top_next": [
+    {
+      "rank": 1,
+      "price": 3700.28,
+      "net_gex": 34109051
+    },
+    {
+      "rank": 2,
+      "price": 3776.46,
+      "net_gex": 29398570
+    },
+    {
+      "rank": 3,
+      "price": 3754.69,
+      "net_gex": 14840569
+    },
+    {
+      "rank": 4,
+      "price": 3732.92,
+      "net_gex": 12737758
+    },
+    {
+      "rank": 5,
+      "price": 3722.04,
+      "net_gex": 11831899
+    }
+  ],
   "top_all": [
     {
       "rank": 1,
-      "price": 7137.49,
-      "net_gex": 8875
+      "price": 3732.92,
+      "net_gex": 47049359
     },
     {
       "rank": 2,
-      "price": 8227.18,
-      "net_gex": 1933
+      "price": 3776.46,
+      "net_gex": 40286309
     },
     {
       "rank": 3,
-      "price": 2669.75,
-      "net_gex": 1192
+      "price": 3700.28,
+      "net_gex": 35955812
     },
     {
       "rank": 4,
-      "price": 2342.84,
-      "net_gex": 825
+      "price": 3711.16,
+      "net_gex": 33365739
+    },
+    {
+      "rank": 5,
+      "price": 4026.77,
+      "net_gex": 27491661
+    },
+    {
+      "rank": 6,
+      "price": 3754.69,
+      "net_gex": 20322993
+    },
+    {
+      "rank": 7,
+      "price": 3830.87,
+      "net_gex": 19340201
+    },
+    {
+      "rank": 8,
+      "price": 3678.51,
+      "net_gex": 17046681
+    },
+    {
+      "rank": 9,
+      "price": 3722.04,
+      "net_gex": 15416424
+    },
+    {
+      "rank": 10,
+      "price": 3809.11,
+      "net_gex": 14565970
     }
   ],
   "sources": [
