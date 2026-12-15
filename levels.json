@@ -1,71 +1,71 @@
 {
   "sample": false,
-  "session": "london",
-  "session_label": "London session",
-  "analyzed_at": "2026-12-14T12:36:04+03:00",
-  "analyzed_at_utc": "2026-12-14T09:36:04+00:00",
+  "session": "asia",
+  "session_label": "Asian session",
+  "analyzed_at": "2026-12-15T09:05:02+03:00",
+  "analyzed_at_utc": "2026-12-15T06:05:02+00:00",
   "spot_source": "PAXGUSDT",
   "ratio_basis": "gold at GLD close",
-  "gld_ratio": 10.8519,
-  "gld_spot": 340.74,
-  "xauusd_spot_at_analysis": 3677.16,
-  "atm_iv": 5.3223,
-  "expected_move_1sd": 1232.85,
+  "gld_ratio": 10.8778,
+  "gld_spot": 335.38,
+  "xauusd_spot_at_analysis": 3677.77,
+  "atm_iv": 6.3787,
+  "expected_move_1sd": 1477.79,
   "call_wall": {
-    "price": 7107.96,
+    "price": 7124.93,
     "open_interest": 906,
-    "gex": 4607
+    "gex": 3202
   },
   "put_wall": {
-    "price": 2658.7,
+    "price": 2665.05,
     "open_interest": 0,
     "gex": 0
   },
-  "gamma_flip": 3512.78,
+  "gamma_flip": 3465.77,
   "resistances": [
     {
-      "price": 4910.01,
+      "price": 5155.56,
       "score": 11.8,
       "open_interest": 0,
       "gex": 0
     },
     {
-      "price": 6142.85,
-      "score": 13.6,
+      "price": 6633.36,
+      "score": 15.8,
       "open_interest": 0,
       "gex": 0
     }
   ],
   "supports": [
     {
-      "price": 2444.31,
-      "score": 16.6,
+      "price": 2199.98,
+      "score": 15.9,
       "open_interest": 0,
       "gex": 0
     },
     {
-      "price": 1211.47,
-      "score": 11.6,
+      "price": 722.18,
+      "score": 10.9,
       "open_interest": 0,
       "gex": 0
     }
   ],
   "top_gex_strikes": [
     {
-      "price": 7107.96,
-      "net_gex": 4607,
+      "price": 7124.93,
+      "net_gex": 3202,
       "call_oi": 906,
       "put_oi": 0
     },
     {
-      "price": 2658.7,
-      "net_gex": 1335,
+      "price": 2665.05,
+      "net_gex": 1309,
       "call_oi": 8,
       "put_oi": 0
     },
     {
-      "price": 8193.15,
-      "net_gex": 941,
+      "price": 8212.7,
+      "net_gex": 653,
       "call_oi": 286,
       "put_oi": 0
     }
@@ -75,67 +75,67 @@
   "gex_strikes": [],
   "peak_gex": {
     "front": {
-      "price": 7107.96,
-      "value": 4607
+      "price": 7124.93,
+      "value": 3202
     },
     "all": {
-      "price": 7107.96,
-      "value": 4607
+      "price": 7124.93,
+      "value": 3202
     }
   },
   "iv_wall_above": {
     "front": {
-      "price": 7107.96,
-      "value": 98
+      "price": 7124.93,
+      "value": 58
     },
     "all": {
-      "price": 7107.96,
-      "value": 98
+      "price": 7124.93,
+      "value": 58
     }
   },
   "iv_wall_below": {
     "front": {
-      "price": 2658.7,
-      "value": 78
+      "price": 2665.05,
+      "value": 69
     },
     "all": {
-      "price": 2658.7,
-      "value": 78
+      "price": 2665.05,
+      "value": 69
     }
   },
   "top_front": [
     {
       "rank": 1,
-      "price": 7107.96,
-      "net_gex": 4607
+      "price": 7124.93,
+      "net_gex": 3202
     },
     {
       "rank": 2,
-      "price": 2658.7,
-      "net_gex": 1335
+      "price": 2665.05,
+      "net_gex": 1309
     },
     {
       "rank": 3,
-      "price": 8193.15,
-      "net_gex": 941
+      "price": 8212.7,
+      "net_gex": 653
     }
   ],
   "top_next": [],
   "top_all": [
     {
       "rank": 1,
-      "price": 7107.96,
-      "net_gex": 4607
+      "price": 7124.93,
+      "net_gex": 3202
     },
     {
       "rank": 2,
-      "price": 2658.7,
-      "net_gex": 1335
+      "price": 2665.05,
+      "net_gex": 1309
     },
     {
       "rank": 3,
-      "price": 8193.15,
-      "net_gex": 941
+      "price": 8212.7,
+      "net_gex": 653
     }
   ],
   "sources": [
