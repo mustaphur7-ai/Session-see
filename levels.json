@@ -1,16 +1,16 @@
 {
   "sample": false,
-  "session": "asia",
-  "session_label": "Asian session",
-  "analyzed_at": "2026-12-15T09:05:02+03:00",
-  "analyzed_at_utc": "2026-12-15T06:05:02+00:00",
+  "session": "london",
+  "session_label": "London session",
+  "analyzed_at": "2026-12-15T14:37:41+03:00",
+  "analyzed_at_utc": "2026-12-15T11:37:41+00:00",
   "spot_source": "PAXGUSDT",
   "ratio_basis": "gold at GLD close",
   "gld_ratio": 10.8778,
   "gld_spot": 335.38,
-  "xauusd_spot_at_analysis": 3677.77,
+  "xauusd_spot_at_analysis": 3678.88,
   "atm_iv": 6.3787,
-  "expected_move_1sd": 1477.79,
+  "expected_move_1sd": 1478.24,
   "call_wall": {
     "price": 7124.93,
     "open_interest": 906,
@@ -24,13 +24,13 @@
   "gamma_flip": 3465.77,
   "resistances": [
     {
-      "price": 5155.56,
+      "price": 5157.12,
       "score": 11.8,
       "open_interest": 0,
       "gex": 0
     },
     {
-      "price": 6633.36,
+      "price": 6635.36,
       "score": 15.8,
       "open_interest": 0,
       "gex": 0
@@ -38,13 +38,13 @@
   ],
   "supports": [
     {
-      "price": 2199.98,
+      "price": 2200.64,
       "score": 15.9,
       "open_interest": 0,
       "gex": 0
     },
     {
-      "price": 722.18,
+      "price": 722.4,
       "score": 10.9,
       "open_interest": 0,
       "gex": 0
