@@ -1,16 +1,16 @@
 {
   "sample": false,
-  "session": "asia",
-  "session_label": "Asian session",
-  "analyzed_at": "2026-12-16T10:07:12+03:00",
-  "analyzed_at_utc": "2026-12-16T07:07:12+00:00",
+  "session": "london",
+  "session_label": "London session",
+  "analyzed_at": "2026-12-16T12:33:43+03:00",
+  "analyzed_at_utc": "2026-12-16T09:33:43+00:00",
   "spot_source": "PAXGUSDT",
   "ratio_basis": "gold at GLD close",
   "gld_ratio": 10.872,
   "gld_spot": 339.16,
-  "xauusd_spot_at_analysis": 3666.24,
+  "xauusd_spot_at_analysis": 3646.99,
   "atm_iv": 7.0237,
-  "expected_move_1sd": 1622.13,
+  "expected_move_1sd": 1613.61,
   "call_wall": {
     "price": 7121.16,
     "open_interest": 906,
@@ -24,28 +24,28 @@
   "gamma_flip": 3502.98,
   "resistances": [
     {
-      "price": 5288.37,
-      "score": 12.0,
+      "price": 5260.6,
+      "score": 12.1,
       "open_interest": 0,
       "gex": 0
     },
     {
-      "price": 6910.5,
-      "score": 16.9,
+      "price": 6874.21,
+      "score": 16.7,
       "open_interest": 0,
       "gex": 0
     }
   ],
   "supports": [
     {
-      "price": 2044.11,
-      "score": 15.6,
+      "price": 2033.38,
+      "score": 15.5,
       "open_interest": 0,
       "gex": 0
     },
     {
-      "price": 421.98,
-      "score": 10.6,
+      "price": 419.77,
+      "score": 10.5,
       "open_interest": 0,
       "gex": 0
     }
@@ -73,12 +73,6 @@
       "price": 2141.79,
       "net_gex": 1075,
       "call_oi": 17,
-      "put_oi": 0
-    },
-    {
-      "price": 2707.13,
-      "net_gex": 973,
-      "call_oi": 7,
       "put_oi": 0
     },
     {
@@ -169,18 +163,18 @@
     },
     {
       "rank": 3,
-      "price": 2707.13,
-      "net_gex": 973
-    },
-    {
-      "rank": 4,
       "price": 1685.16,
       "net_gex": 907
     },
     {
-      "rank": 5,
+      "rank": 4,
       "price": 2065.68,
       "net_gex": 879
+    },
+    {
+      "rank": 5,
+      "price": 2620.15,
+      "net_gex": 186
     }
   ],
   "top_all": [
@@ -206,26 +200,21 @@
     },
     {
       "rank": 5,
-      "price": 2707.13,
-      "net_gex": 973
-    },
-    {
-      "rank": 6,
       "price": 1685.16,
       "net_gex": 907
     },
     {
-      "rank": 7,
+      "rank": 6,
       "price": 2065.68,
       "net_gex": 879
     },
     {
-      "rank": 8,
+      "rank": 7,
       "price": 8208.37,
       "net_gex": 335
     },
     {
-      "rank": 9,
+      "rank": 8,
       "price": 2620.15,
       "net_gex": 186
     }
