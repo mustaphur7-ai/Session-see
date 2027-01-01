@@ -1,16 +1,16 @@
 {
   "sample": false,
-  "session": "asia",
-  "session_label": "Asian session",
-  "analyzed_at": "2027-01-01T04:58:20+03:00",
-  "analyzed_at_utc": "2027-01-01T01:58:20+00:00",
+  "session": "newyork",
+  "session_label": "New York session",
+  "analyzed_at": "2027-01-01T20:05:07+03:00",
+  "analyzed_at_utc": "2027-01-01T17:05:07+00:00",
   "spot_source": "PAXGUSDT",
   "ratio_basis": "gold at GLD close",
   "gld_ratio": 10.8695,
   "gld_spot": 326.91,
-  "xauusd_spot_at_analysis": 3556.71,
+  "xauusd_spot_at_analysis": 3555.77,
   "atm_iv": 0.1762,
-  "expected_move_1sd": 39.47,
+  "expected_move_1sd": 39.46,
   "call_wall": {
     "price": 3804.34,
     "open_interest": 45257,
@@ -25,13 +25,13 @@
   "resistances": [
     {
       "price": 3586.95,
-      "score": 86.2,
+      "score": 86.4,
       "open_interest": 10704,
       "gex": 33765895
     },
     {
       "price": 3641.29,
-      "score": 44.6,
+      "score": 44.5,
       "open_interest": 5199,
       "gex": 12080345
     },
@@ -45,13 +45,13 @@
   "supports": [
     {
       "price": 3532.6,
-      "score": 27.3,
+      "score": 27.1,
       "open_interest": 5753,
       "gex": 15837287
     },
     {
       "price": 3478.25,
-      "score": 98.7,
+      "score": 98.5,
       "open_interest": 32209,
       "gex": 75585757
     },
@@ -135,7 +135,7 @@
       "call_oi": 102,
       "put_oi": 296,
       "vega_exposure": 3983,
-      "change_1d": 4893
+      "change_1d": 0
     },
     {
       "strike": 3282.6,
@@ -145,7 +145,7 @@
       "call_oi": 187,
       "put_oi": 3527,
       "vega_exposure": 30111,
-      "change_1d": 36703
+      "change_1d": 0
     },
     {
       "strike": 3293.47,
@@ -155,7 +155,7 @@
       "call_oi": 327,
       "put_oi": 4055,
       "vega_exposure": 45188,
-      "change_1d": 57979
+      "change_1d": 0
     },
     {
       "strike": 3304.34,
@@ -165,7 +165,7 @@
       "call_oi": 147,
       "put_oi": 816,
       "vega_exposure": 10692,
-      "change_1d": 4831
+      "change_1d": 0
     },
     {
       "strike": 3315.21,
@@ -175,7 +175,7 @@
       "call_oi": 488,
       "put_oi": 6550,
       "vega_exposure": 85125,
-      "change_1d": 68241
+      "change_1d": 0
     },
     {
       "strike": 3326.08,
@@ -185,7 +185,7 @@
       "call_oi": 43,
       "put_oi": 1514,
       "vega_exposure": 17604,
-      "change_1d": 22066
+      "change_1d": 0
     },
     {
       "strike": 3336.95,
@@ -195,7 +195,7 @@
       "call_oi": 1352,
       "put_oi": 2000,
       "vega_exposure": 48496,
-      "change_1d": 17137
+      "change_1d": 0
     },
     {
       "strike": 3347.82,
@@ -205,7 +205,7 @@
       "call_oi": 188,
       "put_oi": 828,
       "vega_exposure": 12941,
-      "change_1d": 7706
+      "change_1d": 0
     },
     {
       "strike": 3358.69,
@@ -215,7 +215,7 @@
       "call_oi": 123,
       "put_oi": 726,
       "vega_exposure": 14032,
-      "change_1d": -3560
+      "change_1d": 0
     },
     {
       "strike": 3369.56,
@@ -225,7 +225,7 @@
       "call_oi": 2191,
       "put_oi": 14048,
       "vega_exposure": 227388,
-      "change_1d": -1006
+      "change_1d": 0
     },
     {
       "strike": 3380.43,
@@ -235,7 +235,7 @@
       "call_oi": 176,
       "put_oi": 897,
       "vega_exposure": 17255,
-      "change_1d": 7784
+      "change_1d": 0
     },
     {
       "strike": 3391.3,
@@ -245,7 +245,7 @@
       "call_oi": 111,
       "put_oi": 2500,
       "vega_exposure": 34187,
-      "change_1d": 34826
+      "change_1d": 0
     },
     {
       "strike": 3402.16,
@@ -255,7 +255,7 @@
       "call_oi": 70,
       "put_oi": 2035,
       "vega_exposure": 34996,
-      "change_1d": 10081
+      "change_1d": 0
     },
     {
       "strike": 3413.03,
@@ -265,7 +265,7 @@
       "call_oi": 343,
       "put_oi": 2394,
       "vega_exposure": 34468,
-      "change_1d": 33181
+      "change_1d": 0
     },
     {
       "strike": 3423.9,
@@ -275,7 +275,7 @@
       "call_oi": 322,
       "put_oi": 8856,
       "vega_exposure": 178526,
-      "change_1d": -860399
+      "change_1d": 0
     },
     {
       "strike": 3434.77,
@@ -285,7 +285,7 @@
       "call_oi": 207,
       "put_oi": 1075,
       "vega_exposure": 25446,
-      "change_1d": -18545
+      "change_1d": 0
     },
     {
       "strike": 3445.64,
@@ -295,7 +295,7 @@
       "call_oi": 278,
       "put_oi": 3772,
       "vega_exposure": 82697,
-      "change_1d": -63415
+      "change_1d": 0
     },
     {
       "strike": 3456.51,
@@ -305,7 +305,7 @@
       "call_oi": 115,
       "put_oi": 820,
       "vega_exposure": 18470,
-      "change_1d": -192629
+      "change_1d": 0
     },
     {
       "strike": 3467.38,
@@ -315,7 +315,7 @@
       "call_oi": 99,
       "put_oi": 1081,
       "vega_exposure": 20931,
-      "change_1d": -18799
+      "change_1d": 0
     },
     {
       "strike": 3478.25,
@@ -325,7 +325,7 @@
       "call_oi": 5135,
       "put_oi": 32209,
       "vega_exposure": 838671,
-      "change_1d": -4463352
+      "change_1d": 0
     },
     {
       "strike": 3489.12,
@@ -335,7 +335,7 @@
       "call_oi": 212,
       "put_oi": 1215,
       "vega_exposure": 23952,
-      "change_1d": 1027
+      "change_1d": 0
     },
     {
       "strike": 3499.99,
@@ -345,7 +345,7 @@
       "call_oi": 191,
       "put_oi": 1379,
       "vega_exposure": 27929,
-      "change_1d": 551027
+      "change_1d": 0
     },
     {
       "strike": 3510.86,
@@ -355,7 +355,7 @@
       "call_oi": 299,
       "put_oi": 1738,
       "vega_exposure": 35802,
-      "change_1d": -370465
+      "change_1d": 0
     },
     {
       "strike": 3521.73,
@@ -365,7 +365,7 @@
       "call_oi": 722,
       "put_oi": 995,
       "vega_exposure": 35926,
-      "change_1d": -2211642
+      "change_1d": 0
     },
     {
       "strike": 3532.6,
@@ -375,7 +375,7 @@
       "call_oi": 3536,
       "put_oi": 5753,
       "vega_exposure": 227552,
-      "change_1d": -5679741
+      "change_1d": 0
     },
     {
       "strike": 3543.47,
@@ -385,7 +385,7 @@
       "call_oi": 653,
       "put_oi": 1158,
       "vega_exposure": 38817,
-      "change_1d": -11360153
+      "change_1d": 0
     },
     {
       "strike": 3554.34,
@@ -395,7 +395,7 @@
       "call_oi": 734,
       "put_oi": 1547,
       "vega_exposure": 54734,
-      "change_1d": -19891972
+      "change_1d": 0
     },
     {
       "strike": 3565.21,
@@ -405,7 +405,7 @@
       "call_oi": 1185,
       "put_oi": 1215,
       "vega_exposure": 57503,
-      "change_1d": -11887328
+      "change_1d": 0
     },
     {
       "strike": 3576.08,
@@ -415,7 +415,7 @@
       "call_oi": 1032,
       "put_oi": 1181,
       "vega_exposure": 48983,
-      "change_1d": 159210
+      "change_1d": 0
     },
     {
       "strike": 3586.95,
@@ -425,7 +425,7 @@
       "call_oi": 10704,
       "put_oi": 74266,
       "vega_exposure": 2115640,
-      "change_1d": -374754
+      "change_1d": 0
     },
     {
       "strike": 3597.82,
@@ -435,7 +435,7 @@
       "call_oi": 1535,
       "put_oi": 830,
       "vega_exposure": 51564,
-      "change_1d": 177956
+      "change_1d": 0
     },
     {
       "strike": 3608.69,
@@ -445,7 +445,7 @@
       "call_oi": 741,
       "put_oi": 797,
       "vega_exposure": 34364,
-      "change_1d": 55746
+      "change_1d": 0
     },
     {
       "strike": 3619.56,
@@ -455,7 +455,7 @@
       "call_oi": 1257,
       "put_oi": 1546,
       "vega_exposure": 64390,
-      "change_1d": 57144
+      "change_1d": 0
     },
     {
       "strike": 3630.42,
@@ -465,7 +465,7 @@
       "call_oi": 2912,
       "put_oi": 2983,
       "vega_exposure": 108348,
-      "change_1d": -24657
+      "change_1d": 0
     },
     {
       "strike": 3641.29,
@@ -475,7 +475,7 @@
       "call_oi": 5199,
       "put_oi": 72970,
       "vega_exposure": 1823961,
-      "change_1d": 6879581
+      "change_1d": 0
     },
     {
       "strike": 3652.16,
@@ -485,7 +485,7 @@
       "call_oi": 1738,
       "put_oi": 823,
       "vega_exposure": 46655,
-      "change_1d": 53326
+      "change_1d": 0
     },
     {
       "strike": 3663.03,
@@ -495,7 +495,7 @@
       "call_oi": 3449,
       "put_oi": 796,
       "vega_exposure": 70343,
-      "change_1d": 109466
+      "change_1d": 0
     },
     {
       "strike": 3673.9,
@@ -505,7 +505,7 @@
       "call_oi": 1091,
       "put_oi": 1261,
       "vega_exposure": 40487,
-      "change_1d": 55418
+      "change_1d": 0
     },
     {
       "strike": 3684.77,
@@ -515,7 +515,7 @@
       "call_oi": 4778,
       "put_oi": 715,
       "vega_exposure": 64513,
-      "change_1d": -257539
+      "change_1d": 0
     },
     {
       "strike": 3695.64,
@@ -525,7 +525,7 @@
       "call_oi": 8456,
       "put_oi": 8550,
       "vega_exposure": 322604,
-      "change_1d": -269556
+      "change_1d": 0
     },
     {
       "strike": 3706.51,
@@ -535,7 +535,7 @@
       "call_oi": 938,
       "put_oi": 1421,
       "vega_exposure": 44847,
-      "change_1d": 16613
+      "change_1d": 0
     },
     {
       "strike": 3717.38,
@@ -545,7 +545,7 @@
       "call_oi": 2469,
       "put_oi": 691,
       "vega_exposure": 37392,
-      "change_1d": -49013
+      "change_1d": 0
     },
     {
       "strike": 3728.25,
@@ -555,7 +555,7 @@
       "call_oi": 1858,
       "put_oi": 708,
       "vega_exposure": 35523,
-      "change_1d": -33908
+      "change_1d": 0
     },
     {
       "strike": 3739.12,
@@ -565,7 +565,7 @@
       "call_oi": 1186,
       "put_oi": 919,
       "vega_exposure": 30430,
-      "change_1d": -35891
+      "change_1d": 0
     },
     {
       "strike": 3749.99,
@@ -575,7 +575,7 @@
       "call_oi": 12501,
       "put_oi": 9632,
       "vega_exposure": 336576,
-      "change_1d": -235305
+      "change_1d": 0
     },
     {
       "strike": 3760.86,
@@ -585,7 +585,7 @@
       "call_oi": 4733,
       "put_oi": 870,
       "vega_exposure": 86917,
-      "change_1d": -68585
+      "change_1d": 0
     },
     {
       "strike": 3771.73,
@@ -595,7 +595,7 @@
       "call_oi": 2030,
       "put_oi": 917,
       "vega_exposure": 31537,
-      "change_1d": -107843
+      "change_1d": 0
     },
     {
       "strike": 3782.6,
@@ -605,7 +605,7 @@
       "call_oi": 2502,
       "put_oi": 872,
       "vega_exposure": 35606,
-      "change_1d": -102307
+      "change_1d": 0
     },
     {
       "strike": 3793.47,
@@ -615,7 +615,7 @@
       "call_oi": 2252,
       "put_oi": 807,
       "vega_exposure": 30174,
-      "change_1d": -141312
+      "change_1d": 0
     },
     {
       "strike": 3804.34,
@@ -625,7 +625,7 @@
       "call_oi": 45257,
       "put_oi": 48384,
       "vega_exposure": 1141471,
-      "change_1d": -6070124
+      "change_1d": 0
     },
     {
       "strike": 3815.21,
@@ -635,7 +635,7 @@
       "call_oi": 2817,
       "put_oi": 1185,
       "vega_exposure": 54087,
-      "change_1d": -161207
+      "change_1d": 0
     },
     {
       "strike": 3826.08,
@@ -645,7 +645,7 @@
       "call_oi": 1476,
       "put_oi": 3367,
       "vega_exposure": 53921,
-      "change_1d": -559109
+      "change_1d": 0
     },
     {
       "strike": 3836.95,
@@ -655,7 +655,7 @@
       "call_oi": 15374,
       "put_oi": 582,
       "vega_exposure": 174385,
-      "change_1d": -441847
+      "change_1d": 0
     }
   ],
   "peak_gex": {
